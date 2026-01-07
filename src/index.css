@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.stripe-custom-button {
+  width: 100%;
+  background-color: #a0978c;
+  color: white;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  border-radius: 0.75rem;
+  transition: all 0.2s;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+}
+
+.stripe-custom-button:hover {
+  background-color: #8d8578;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
